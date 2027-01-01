@@ -30,6 +30,12 @@ The inference engine is a deterministic local simulator. It does not call a paid
 
 ## Architecture
 
+<div align="center">
+
+<img src="docs/architecture.gif" alt="Animated telemetry flow from the client through the FastAPI AI Gateway, PIIRedactingSpanProcessor, and OTel Collector to Langfuse, Prometheus, and Sentry within Kubernetes" width="1000">
+
+</div>
+
 ```mermaid
 flowchart LR
     Client["Client"] --> GW["FastAPI AI Gateway"]
