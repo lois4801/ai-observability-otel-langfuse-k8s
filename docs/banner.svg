@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="460" viewBox="0 0 1400 460" role="img" aria-labelledby="title desc">
+  <title id="title">AI Observability Gateway — Royal Amethyst and Cyan Telemetry</title>
+  <desc id="desc">Vector banner showing a FastAPI gateway emitting OpenTelemetry traces toward Langfuse, Prometheus, and Sentry inside Kubernetes.</desc>
+  <defs>
+    <linearGradient id="canvas" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#120B24"/>
+      <stop offset="55%" stop-color="#1B1033"/>
+      <stop offset="100%" stop-color="#0B1C28"/>
+    </linearGradient>
+    <linearGradient id="amethyst" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#C4B5FD"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#67E8F9"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="18%" cy="20%" r="45%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowC" cx="86%" cy="78%" r="42%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+  </defs>
+
+  <rect width="1400" height="460" rx="28" fill="url(#canvas)"/>
+  <rect width="1400" height="460" rx="28" fill="url(#glowA)"/>
+  <rect width="1400" height="460" rx="28" fill="url(#glowC)"/>
+
+  <g opacity="0.18" stroke="#8B5CF6" stroke-width="1">
+    <path d="M0 78 H1400 M0 156 H1400 M0 234 H1400 M0 312 H1400 M0 390 H1400"/>
+    <path d="M90 0 V460 M210 0 V460 M330 0 V460 M450 0 V460 M570 0 V460 M690 0 V460 M810 0 V460 M930 0 V460 M1050 0 V460 M1170 0 V460 M1290 0 V460"/>
+  </g>
+
+  <rect x="28" y="28" width="1344" height="404" rx="22" fill="none" stroke="#8B5CF6" stroke-opacity="0.35"/>
+  <rect x="40" y="40" width="1320" height="380" rx="18" fill="none" stroke="#06B6D4" stroke-opacity="0.18"/>
+
+  <text x="78" y="108" fill="#67E8F9" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="18" letter-spacing="4">ROYAL AMETHYST  ·  CYAN TELEMETRY</text>
+  <text x="76" y="178" fill="#F8FAFC" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="54" font-weight="700">AI Observability Gateway</text>
+  <text x="78" y="226" fill="#DDD6FE" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="24">GenAI tracing, Langfuse, Sentry, and Kubernetes</text>
+
+  <g transform="translate(78 268)">
+    <rect width="168" height="42" rx="21" fill="#8B5CF6" fill-opacity="0.18" stroke="#8B5CF6"/>
+    <text x="84" y="27" text-anchor="middle" fill="#EDE9FE" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="16">OTel GenAI</text>
+    <rect x="184" width="168" height="42" rx="21" fill="#06B6D4" fill-opacity="0.16" stroke="#06B6D4"/>
+    <text x="268" y="27" text-anchor="middle" fill="#CFFAFE" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="16">Langfuse</text>
+    <rect x="368" width="150" height="42" rx="21" fill="#8B5CF6" fill-opacity="0.18" stroke="#A78BFA"/>
+    <text x="443" y="27" text-anchor="middle" fill="#EDE9FE" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="16">Sentry</text>
+    <rect x="534" width="196" height="42" rx="21" fill="#06B6D4" fill-opacity="0.16" stroke="#22D3EE"/>
+    <text x="632" y="27" text-anchor="middle" fill="#CFFAFE" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="16">Helm + Kustomize</text>
+  </g>
+
+  <g transform="translate(790 88) scale(0.92)">
+    <rect x="0" y="36" width="196" height="118" rx="16" fill="#1E1438" stroke="#8B5CF6" stroke-width="2"/>
+    <text x="98" y="86" text-anchor="middle" fill="#F5F3FF" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="700">FastAPI</text>
+    <text x="98" y="114" text-anchor="middle" fill="#C4B5FD" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14">/v1/infer</text>
+
+    <path d="M196 95 H268" stroke="url(#cyan)" stroke-width="3"/>
+    <circle cx="268" cy="95" r="5" fill="#06B6D4"/>
+
+    <rect x="276" y="18" width="210" height="154" rx="16" fill="#10202A" stroke="#06B6D4" stroke-width="2"/>
+    <text x="381" y="78" text-anchor="middle" fill="#ECFEFF" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="700">OTel Collector</text>
+    <text x="381" y="108" text-anchor="middle" fill="#67E8F9" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14">OTLP HTTP / gRPC</text>
+    <text x="381" y="132" text-anchor="middle" fill="#A5F3FC" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13">PII-safe export</text>
+
+    <path d="M330 172 C330 214, 250 214, 214 246" stroke="#8B5CF6" stroke-width="2.5" fill="none"/>
+    <path d="M381 172 V246" stroke="#06B6D4" stroke-width="2.5"/>
+    <path d="M432 172 C432 214, 500 214, 536 246" stroke="#8B5CF6" stroke-width="2.5" fill="none"/>
+
+    <rect x="132" y="246" width="150" height="72" rx="14" fill="#1E1438" stroke="#A78BFA"/>
+    <text x="207" y="288" text-anchor="middle" fill="#EDE9FE" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="18">Langfuse</text>
+
+    <rect x="306" y="246" width="150" height="72" rx="14" fill="#10202A" stroke="#22D3EE"/>
+    <text x="381" y="288" text-anchor="middle" fill="#CFFAFE" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="18">Prometheus</text>
+
+    <rect x="480" y="246" width="140" height="72" rx="14" fill="#1E1438" stroke="#8B5CF6"/>
+    <text x="550" y="288" text-anchor="middle" fill="#EDE9FE" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="18">Sentry</text>
+  </g>
+
+  <g fill="#06B6D4" opacity="0.9">
+    <circle cx="812" cy="392" r="3"/>
+    <circle cx="828" cy="392" r="3"/>
+    <circle cx="844" cy="392" r="3"/>
+  </g>
+  <text x="78" y="392" fill="#94A3B8" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="16">PII redaction before export  ·  non-root containers  ·  validated Helm and Kustomize</text>
+</svg>
