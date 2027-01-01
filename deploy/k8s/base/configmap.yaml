@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: ai-obs-gateway
+  namespace: ai-obs
+data:
+  OTEL_EXPORTER_OTLP_ENDPOINT: "http://otel-collector.ai-obs.svc.cluster.local:4318"
+  OTEL_EXPORTER_OTLP_PROTOCOL: "http/protobuf"
+  OTEL_SERVICE_NAME: "ai-obs-gateway"
+  LOG_LEVEL: "info"

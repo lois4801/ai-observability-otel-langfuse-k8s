@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: ai-obs-gateway
+  namespace: ai-obs
+  labels:
+    app.kubernetes.io/name: ai-obs-gateway
+spec:
+  type: ClusterIP
+  selector:
+    app.kubernetes.io/name: ai-obs-gateway
+  ports:
+    - name: http
+      port: 8080
+      targetPort: http

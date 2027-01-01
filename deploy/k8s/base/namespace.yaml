@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: ai-obs
+  labels:
+    app.kubernetes.io/name: ai-obs-gateway
+    pod-security.kubernetes.io/enforce: restricted
